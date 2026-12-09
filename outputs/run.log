@@ -1,0 +1,87 @@
+model: arcface_r50
+loaded 13233 images
+{'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+holding out evaluation images:
+  Caucasian: 256 evaluation images
+  African: 256 evaluation images
+  Asian: 256 evaluation images
+  Indian: 120 evaluation images
+running 18 calibrations
+[1/18] balanced        seed 0  Cauc=0.147%  Afri=0.175%  Asia=0.156%  Indi=0.155%   worst=African  ratio=1.19
+[2/18] balanced        seed 1  Cauc=0.151%  Afri=0.179%  Asia=0.159%  Indi=0.159%   worst=African  ratio=1.19
+[3/18] balanced        seed 2  Cauc=0.151%  Afri=0.180%  Asia=0.160%  Indi=0.159%   worst=African  ratio=1.19
+[4/18] caucasian_only  seed 0  Cauc=0.160%  Afri=0.192%  Asia=0.170%  Indi=0.170%   worst=African  ratio=1.20
+[5/18] caucasian_only  seed 1  Cauc=0.157%  Afri=0.188%  Asia=0.167%  Indi=0.166%   worst=African  ratio=1.19
+[6/18] caucasian_only  seed 2  Cauc=0.150%  Afri=0.179%  Asia=0.159%  Indi=0.159%   worst=African  ratio=1.20
+[7/18] african_only    seed 0  Cauc=0.138%  Afri=0.163%  Asia=0.145%  Indi=0.145%   worst=African  ratio=1.19
+[8/18] african_only    seed 1  Cauc=0.132%  Afri=0.156%  Asia=0.140%  Indi=0.139%   worst=African  ratio=1.18
+[9/18] african_only    seed 2  Cauc=0.135%  Afri=0.160%  Asia=0.143%  Indi=0.142%   worst=African  ratio=1.19
+[10/18] asian_only      seed 0  Cauc=0.152%  Afri=0.180%  Asia=0.160%  Indi=0.159%   worst=African  ratio=1.19
+[11/18] asian_only      seed 1  Cauc=0.152%  Afri=0.181%  Asia=0.160%  Indi=0.160%   worst=African  ratio=1.19
+[12/18] asian_only      seed 2  Cauc=0.151%  Afri=0.180%  Asia=0.159%  Indi=0.158%   worst=African  ratio=1.19
+[13/18] skewed          seed 0  Cauc=0.157%  Afri=0.187%  Asia=0.166%  Indi=0.166%   worst=African  ratio=1.19
+[14/18] skewed          seed 1  Cauc=0.154%  Afri=0.184%  Asia=0.163%  Indi=0.163%   worst=African  ratio=1.20
+[15/18] skewed          seed 2  Cauc=0.155%  Afri=0.185%  Asia=0.164%  Indi=0.164%   worst=African  ratio=1.19
+[16/18] random          seed 0  Cauc=0.157%  Afri=0.187%  Asia=0.166%  Indi=0.166%   worst=African  ratio=1.19
+[17/18] random          seed 1  Cauc=0.152%  Afri=0.182%  Asia=0.162%  Indi=0.161%   worst=African  ratio=1.20
+[18/18] random          seed 2  Cauc=0.154%  Afri=0.184%  Asia=0.163%  Indi=0.162%   worst=African  ratio=1.19
+wrote ~/in-progress/maya/fairquant-v2/outputs/clipping_arcface_r50.csv  (1377s)
+Now run: python scripts/analyse.py
+model: mobilefacenet
+loaded 13233 images
+{'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+holding out evaluation images:
+  Caucasian: 256 evaluation images
+  African: 256 evaluation images
+  Asian: 256 evaluation images
+  Indian: 120 evaluation images
+running 18 calibrations
+[1/18] balanced        seed 0  Cauc=0.165%  Afri=0.179%  Asia=0.167%  Indi=0.164%   worst=African  ratio=1.09
+[2/18] balanced        seed 1  Cauc=0.167%  Afri=0.181%  Asia=0.169%  Indi=0.166%   worst=African  ratio=1.10
+[3/18] balanced        seed 2  Cauc=0.168%  Afri=0.183%  Asia=0.170%  Indi=0.167%   worst=African  ratio=1.10
+[4/18] caucasian_only  seed 0  Cauc=0.176%  Afri=0.194%  Asia=0.180%  Indi=0.176%   worst=African  ratio=1.10
+[5/18] caucasian_only  seed 1  Cauc=0.175%  Afri=0.193%  Asia=0.179%  Indi=0.176%   worst=African  ratio=1.10
+[6/18] caucasian_only  seed 2  Cauc=0.171%  Afri=0.188%  Asia=0.174%  Indi=0.171%   worst=African  ratio=1.10
+[7/18] african_only    seed 0  Cauc=0.159%  Afri=0.170%  Asia=0.160%  Indi=0.157%   worst=African  ratio=1.09
+[8/18] african_only    seed 1  Cauc=0.159%  Afri=0.170%  Asia=0.160%  Indi=0.156%   worst=African  ratio=1.09
+[9/18] african_only    seed 2  Cauc=0.158%  Afri=0.169%  Asia=0.159%  Indi=0.155%   worst=African  ratio=1.09
+[10/18] asian_only      seed 0  Cauc=0.169%  Afri=0.183%  Asia=0.170%  Indi=0.167%   worst=African  ratio=1.10
+[11/18] asian_only      seed 1  Cauc=0.167%  Afri=0.183%  Asia=0.170%  Indi=0.167%   worst=African  ratio=1.10
+[12/18] asian_only      seed 2  Cauc=0.167%  Afri=0.182%  Asia=0.169%  Indi=0.166%   worst=African  ratio=1.10
+[13/18] skewed          seed 0  Cauc=0.174%  Afri=0.191%  Asia=0.177%  Indi=0.174%   worst=African  ratio=1.10
+[14/18] skewed          seed 1  Cauc=0.168%  Afri=0.185%  Asia=0.171%  Indi=0.168%   worst=African  ratio=1.10
+[15/18] skewed          seed 2  Cauc=0.175%  Afri=0.192%  Asia=0.178%  Indi=0.174%   worst=African  ratio=1.10
+[16/18] random          seed 0  Cauc=0.173%  Afri=0.190%  Asia=0.176%  Indi=0.173%   worst=African  ratio=1.10
+[17/18] random          seed 1  Cauc=0.169%  Afri=0.185%  Asia=0.172%  Indi=0.169%   worst=African  ratio=1.10
+[18/18] random          seed 2  Cauc=0.174%  Afri=0.192%  Asia=0.178%  Indi=0.174%   worst=African  ratio=1.10
+wrote ~/in-progress/maya/fairquant-v2/outputs/clipping_mobilefacenet.csv  (191s)
+Now run: python scripts/analyse.py
+model: glint_r100
+loaded 13233 images
+{'Caucasian': np.int64(7865), 'Unknown': np.int64(3610), 'Asian': np.int64(914), 'African': np.int64(724), 'Indian': np.int64(120)}
+holding out evaluation images:
+  Caucasian: 256 evaluation images
+  African: 256 evaluation images
+  Asian: 256 evaluation images
+  Indian: 120 evaluation images
+running 18 calibrations
+[1/18] balanced        seed 0  Cauc=0.152%  Afri=0.170%  Asia=0.154%  Indi=0.154%   worst=African  ratio=1.12
+[2/18] balanced        seed 1  Cauc=0.154%  Afri=0.172%  Asia=0.156%  Indi=0.156%   worst=African  ratio=1.12
+[3/18] balanced        seed 2  Cauc=0.156%  Afri=0.175%  Asia=0.158%  Indi=0.159%   worst=African  ratio=1.12
+[4/18] caucasian_only  seed 0  Cauc=0.161%  Afri=0.182%  Asia=0.164%  Indi=0.165%   worst=African  ratio=1.13
+[5/18] caucasian_only  seed 1  Cauc=0.159%  Afri=0.179%  Asia=0.162%  Indi=0.162%   worst=African  ratio=1.13
+[6/18] caucasian_only  seed 2  Cauc=0.156%  Afri=0.176%  Asia=0.159%  Indi=0.159%   worst=African  ratio=1.13
+[7/18] african_only    seed 0  Cauc=0.143%  Afri=0.158%  Asia=0.144%  Indi=0.144%   worst=African  ratio=1.11
+[8/18] african_only    seed 1  Cauc=0.137%  Afri=0.152%  Asia=0.138%  Indi=0.138%   worst=African  ratio=1.11
+[9/18] african_only    seed 2  Cauc=0.141%  Afri=0.156%  Asia=0.142%  Indi=0.142%   worst=African  ratio=1.11
+[10/18] asian_only      seed 0  Cauc=0.153%  Afri=0.172%  Asia=0.155%  Indi=0.155%   worst=African  ratio=1.12
+[11/18] asian_only      seed 1  Cauc=0.156%  Afri=0.175%  Asia=0.157%  Indi=0.158%   worst=African  ratio=1.12
+[12/18] asian_only      seed 2  Cauc=0.156%  Afri=0.174%  Asia=0.157%  Indi=0.158%   worst=African  ratio=1.12
+[13/18] skewed          seed 0  Cauc=0.158%  Afri=0.178%  Asia=0.161%  Indi=0.161%   worst=African  ratio=1.13
+[14/18] skewed          seed 1  Cauc=0.159%  Afri=0.179%  Asia=0.161%  Indi=0.162%   worst=African  ratio=1.13
+[15/18] skewed          seed 2  Cauc=0.158%  Afri=0.177%  Asia=0.160%  Indi=0.160%   worst=African  ratio=1.13
+[16/18] random          seed 0  Cauc=0.158%  Afri=0.178%  Asia=0.161%  Indi=0.161%   worst=African  ratio=1.13
+[17/18] random          seed 1  Cauc=0.156%  Afri=0.176%  Asia=0.159%  Indi=0.159%   worst=African  ratio=1.13
+[18/18] random          seed 2  Cauc=0.157%  Afri=0.177%  Asia=0.160%  Indi=0.159%   worst=African  ratio=1.13
+wrote ~/in-progress/maya/fairquant-v2/outputs/clipping_glint_r100.csv  (23252s)
+Now run: python scripts/analyse.py

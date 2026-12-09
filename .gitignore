@@ -1,0 +1,19 @@
+# Data and model files are large and downloaded separately
+data/
+*.npz
+*.onnx
+*.parquet
+
+# Python
+.venv
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Personal documents
+*.docx
+*.pdf
